@@ -6,13 +6,13 @@ Below are the concept and tech stack required to be a DevOps Engineer / SRE:
 2022 Goals:
 -------------
 ## Certifications:
-CKAD - Completed - Target: Feb'22 <br>
-CKA - In Progress - Target: Mar'22
-GitOPs Fundamentals for argo - Target-Apr'22
-GOS Certification  - Apr'22 - In Progress
-AWS Associate for Developers - May'22
-AWS Solution Architect - Jun'22
-Symphony (BDK2.0 Certification) - Jul'22
+<b><i>CKAD - Target: Feb'22 - Completed</b></i> <br>
+CKA  - Target: Apr'22 - In Progress<br>
+GitOPs Fundamentals for argo - Target-May'22<br>
+GOS Certification  - Apr'22 - In Progress<br>
+AWS Associate for Developers - Jun'22<br>
+AWS Solution Architect - Aug'22<br>
+Symphony (BDK2.0 Certification) - May'22<br>
 
 ## Development:
 Core Java - May'22 <br>
